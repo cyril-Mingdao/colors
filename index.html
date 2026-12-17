@@ -746,7 +746,7 @@ d.addEventListener('fullscreenchange',fsc);d.addEventListener('webkitfullscreenc
 /* 下載鈕：先預覽（不進入全螢幕），再按「下載 PDF」。Chrome／Edge 電腦版開「另存新檔」並預設桌面，其他瀏覽器用一般下載。
    © 2026 詹宗龍（臺中明道中學） */
 (() => {
-  const DOCS = [{"tab": "講義(小組)", "title": "學思達講義(小組)《色水叫啥名》", "img": ["handout-1.webp?v=33cb7cb8", "handout-2.webp?v=b1c9ca4e", "handout-3.webp?v=c7402890", "handout-4.webp?v=432eace0", "handout-5.webp?v=3d64ae2c"], "pdf": "handout.pdf?v=a06dd405", "name": "詹宗龍-色水叫啥名-學思達講義(小組).pdf", "wide": true}], LINKS = [];
+  const DOCS = [{"tab": "講義(小組)", "title": "學思達講義(小組)《色水叫啥名》", "img": ["handout-1.webp?v=33cb7cb8", "handout-2.webp?v=b1c9ca4e", "handout-3.webp?v=c7402890", "handout-4.webp?v=432eace0", "handout-5.webp?v=3d64ae2c"], "pdf": "handout.pdf?v=a06dd405", "name": "詹宗龍-色水叫啥名-學思達講義(小組).pdf", "wide": true}, {"tab": "講義(個人)", "title": "學思達講義(個人)《色水叫啥名》", "img": ["handout-personal-1.webp?v=06327992", "handout-personal-2.webp?v=a15a2f55"], "pdf": "handout-personal.pdf?v=9e2e9117", "name": "詹宗龍-色水叫啥名-學思達講義(個人).pdf", "wide": true}], LINKS = [];
   const d = document, $ = id => d.getElementById(id);
   const ov = d.createElement('div');
   ov.id = 'thk'; ov.hidden = true; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', '下載');
